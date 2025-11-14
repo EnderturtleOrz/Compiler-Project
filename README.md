@@ -1,4 +1,4 @@
-# CUHKSZ CSC4180 — 2024 Spring Projects
+# CUHKSZ CSC4180 — 2025 Spring Projects
 
 [Original Course Page (with full project skeleton and descriptions)](https://github.com/tonyyxliu/CSC4180-Compiler)
 
