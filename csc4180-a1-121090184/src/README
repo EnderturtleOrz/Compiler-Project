@@ -1,0 +1,5 @@
+To use verify_compiler.sh, copy testcases folder first.
+
+```bash
+cp ../testcases ./ -r
+```

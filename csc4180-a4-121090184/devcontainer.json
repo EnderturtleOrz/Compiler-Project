@@ -1,0 +1,23 @@
+{
+    "image": "mcr.microsoft.com/vscode/devcontainers/base:ubuntu-24.04",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {
+            "configureZshAsDefaultShell": true
+        },
+        "ghcr.io/devcontainers/features/python:1": {
+            "toolsToInstall": "lit"
+        },
+        "ghcr.io/devcontainers-community/features/llvm:3": {
+            "version": 19
+        },
+        "ghcr.io/devcontainers-extra/features/cmake:1": {
+            "version": "3.31.4"
+        },
+        "ghcr.io/devcontainers-extra/features/apt-packages:1": {
+            "packages": "libzstd-dev"
+        }
+    },
+    "containerEnv": {
+        "LLVM_DIR": "/usr/lib/llvm-19"
+    }
+}
